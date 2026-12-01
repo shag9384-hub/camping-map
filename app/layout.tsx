@@ -4,10 +4,11 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { SITE } from "@/lib/site";
 
-// 구글 서치콘솔·네이버 서치어드바이저 소유확인 값은 도메인마다 다르므로
-// 배포 환경변수(NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION / NEXT_PUBLIC_NAVER_SITE_VERIFICATION)로만 넣는다.
-const GOOGLE_VERIFICATION = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim();
-const NAVER_VERIFICATION = process.env.NEXT_PUBLIC_NAVER_SITE_VERIFICATION?.trim();
+// 구글 서치콘솔·네이버 서치어드바이저 소유확인 값.
+// 도메인별 값이므로 배포 환경변수(NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION / NEXT_PUBLIC_NAVER_SITE_VERIFICATION)를
+// 우선 쓰고, 설정이 없으면 camping.gonggongmap.com 기준 기본값을 그대로 출력한다.
+const GOOGLE_VERIFICATION = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim() || "L9H3yyiSvBU74Wcs2WPfZPKk6NVMZ0nSxYdr_k-RsHE";
+const NAVER_VERIFICATION = process.env.NEXT_PUBLIC_NAVER_SITE_VERIFICATION?.trim() || "9b9841ba46b6a93b230d5d9ed3ea57f8ed193ef0";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
