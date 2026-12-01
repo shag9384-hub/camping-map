@@ -1,0 +1,32 @@
+{
+  "name": "camping-map",
+  "version": "1.0.0",
+  "private": true,
+  "description": "전국 캠핑장 찾기 (오토캠핑·글램핑·카라반, 공공데이터 기반 정적 SEO 사이트)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "data": "python3 scripts/build_data.py",
+    "fetch": "python3 scripts/fetch_data.py",
+    "partners": "python3 scripts/fetch_partners.py",
+    "qa": "python3 scripts/qa.py"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

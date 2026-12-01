@@ -1,0 +1,125 @@
+export type PetCode = "ok" | "small" | "no" | null;
+
+export type Camp = {
+  slug: string;
+  name: string;
+  sido: string;
+  sidoFull: string;
+  sidoSlug: string;
+  sigungu: string;
+  sigunguSlug: string;
+  address: string;
+  types: string[];
+  primary: string;
+  general: number;
+  auto: number;
+  glamping: number;
+  caravan: number;
+  sites: number | null;
+  stdSites: number | null;
+  facilityLabels: string[];
+  facilityCodes: string[];
+  electric: boolean;
+  hotWater: boolean;
+  wifi: boolean;
+  firewood: boolean;
+  pool: boolean;
+  exercise: boolean;
+  playground: boolean;
+  mart: boolean;
+  trail: boolean;
+  trampoline: boolean;
+  sportsField: boolean;
+  dumpStation: boolean;
+  pet: PetCode;
+  themes: string[];
+  nearby: string[];
+  safety: {
+    extinguisher: number;
+    fireWater: number;
+    fireSand: number;
+    heatDetector: number;
+  };
+  safetyNote: string | null;
+  facilityNote: string | null;
+  lat: number | null;
+  lng: number | null;
+  phone: string | null;
+  capacity: number | null;
+  parking: number | null;
+  useTime: string | null;
+  useCharge: string | null;
+  licensedAt: string | null;
+  /** 개별 페이지(/camp/[slug])를 만드는 캠핑장인지 */
+  detail: boolean;
+};
+
+export type Sigungu = {
+  name: string;
+  slug: string;
+  count: number;
+  glamping: number;
+  caravan: number;
+  auto: number;
+  general: number;
+  petOk: number;
+  electric: number;
+  pool: number;
+  sites: number;
+};
+
+export type Region = {
+  name: string;
+  fullName: string;
+  slug: string;
+  count: number;
+  glamping: number;
+  caravan: number;
+  auto: number;
+  general: number;
+  petOk: number;
+  electric: number;
+  pool: number;
+  coords: number;
+  sites: number;
+  sigungu: Sigungu[];
+};
+
+export type Meta = {
+  sourcePrimary: string;
+  sourcePrimaryUrl: string;
+  sourcePrimaryDate: string;
+  sourceSecondary: string;
+  sourceSecondaryUrl: string;
+  sourceSecondaryDate: string;
+  collectedAt: string;
+  rawRows: number;
+  rawStdRows: number;
+  camps: number;
+  sidoCount: number;
+  sigunguCount: number;
+  withCoords: number;
+  withPhone: number;
+  glamping: number;
+  caravan: number;
+  auto: number;
+  general: number;
+  petOk: number;
+  petSmall: number;
+  petNo: number;
+  petUnknown: number;
+  electric: number;
+  hotWater: number;
+  wifi: number;
+  pool: number;
+  playground: number;
+  mart: number;
+  dump: number;
+  large: number;
+  noType: number;
+  totalSites: number;
+  detailPages: number;
+  dropped: Record<string, number>;
+};
+
+export type ThemeCounts = Record<string, number>;

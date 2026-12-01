@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.next-build/
+.next-*/
+raw/
+qa/
+*.log
+.DS_Store
+.env*.local
+logs/
+scripts/qa/
+*.tsbuildinfo
+qa_report*.json
