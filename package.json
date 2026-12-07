@@ -5,7 +5,9 @@
   "description": "전국 캠핑장 찾기 (오토캠핑·글램핑·카라반, 공공데이터 기반 정적 SEO 사이트)",
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/build_redirect_index.mjs",
     "build": "next build",
+    "redirects": "node scripts/build_redirect_index.mjs",
     "start": "next start",
     "data": "python3 scripts/build_data.py",
     "fetch": "python3 scripts/fetch_data.py",
