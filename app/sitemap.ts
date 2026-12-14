@@ -13,7 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/guide/types`, lastModified, changeFrequency: "monthly", priority: 0.6 },
     { url: `${base}/guide/facility`, lastModified, changeFrequency: "monthly", priority: 0.6 },
     { url: `${base}/about`, lastModified, changeFrequency: "yearly", priority: 0.3 },
-    { url: `${base}/privacy`, lastModified, changeFrequency: "yearly", priority: 0.2 },
+    // /privacy는 noindex(색인 제외) 페이지라 사이트맵에 넣지 않습니다.
   ];
 
   const regionPages: MetadataRoute.Sitemap = regions.map((r) => ({
